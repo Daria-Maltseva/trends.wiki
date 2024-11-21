@@ -457,6 +457,36 @@ Strong components
 Есть объяснимые кейсы, а есть странные (разные годы, взаимно цитирующие др.друга)
 ![image](https://github.com/user-attachments/assets/3fd53c08-dacc-4281-903e-b690af5b3f34)
 
+Preprint transformation - 133 174 узлов (добавилось 45 узлов)       
+       
+### Main Path
+```      
+Acyclic network - Create weighted network + Vector - Traversal weights - Search Path Count (SPC) 
+Create Subnetwork - Main Paths - Global search - Standard 
+```
+![image](https://github.com/user-attachments/assets/c737c33e-d25d-4697-b733-189131f6e84f)
 
-Preprint transformation 
-Main Path 
+```
+Key Routes
+```
+[1-30] 
+![image](https://github.com/user-attachments/assets/a335d538-6ddc-4ff8-98f1-ad32679dc943)
+
+Islands      
+Выделяем основной остров (187 узлов) и еще 7 узлов        
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    132856   99.7612    132856   99.7612 BONNEAU_J(2015):104
+         1       187    0.1404    133043   99.9016 EYAL_I(2016):45
+         2        34    0.0255    133077   99.9272 CHEN_L(2014)76:210
+         3        19    0.0143    133096   99.9414 CARLET_C(2010):398
+         4        16    0.0120    133112   99.9534 KUMAR_P(2022)18:6358
+         5        16    0.0120    133128   99.9655 JOVANOVI_M(2022)184:121981
+         6        16    0.0120    133144   99.9775 ALI_I(2015):63
+         7        16    0.0120    133160   99.9895 FERNГЎND_T(2019)19:s19153319
+         8        14    0.0105    133174  100.0000 HABIB_G(2022)14:fi14110341
+ ----------------------------------------------------------------
+       Sum    133174  100.0000
+```
+![image](https://github.com/user-attachments/assets/4d496f28-2b7c-43a8-9acb-1cce70e48021)
