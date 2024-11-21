@@ -472,7 +472,7 @@ Key Routes
 [1-30] 
 ![image](https://github.com/user-attachments/assets/a335d538-6ddc-4ff8-98f1-ad32679dc943)
 
-Islands      
+## Islands      
 Выделяем основной остров (187 узлов) и еще 7 узлов        
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
