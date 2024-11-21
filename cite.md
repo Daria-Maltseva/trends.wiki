@@ -21,6 +21,31 @@ C 2000-х гг.:
 ![image](https://github.com/user-attachments/assets/a318932e-3c18-4af2-a912-61ef0bc58829)
 Посчитать, как сильно вообще растет массив публикаций (темпы роста) 
 
+Только публикации DC=1 (хиты) 
+```
+setwd("C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/ANR-Lab НИРы и Проекты/Т-тренды/Выгрузка_БЧ/Networks - WoSBch/Derived")
+getwd()
+Y <- read.csv("./YearDC1.clu",header=FALSE,skip=2)$V1
+t <- table(Y)
+t
+Y
+years <- as.numeric(names(t))
+year <- years[2:13]
+year
+freq <- t[2:13]
+freq
+max(freq)
+yt <- c(0,500,1000,2000, 3000, 4000); yl <- c("0","500","1000","2000", "3000", "4000")
+plot(year,freq,cex=1.5,pch=16,main="Publications per year (hits)",yaxt="n")
+axis(side=2,at=yt, labels=yl)
+```
+
+```
+> max(freq)
+[1] 3822
+```
+![image](https://github.com/user-attachments/assets/a8f03726-da41-4784-8ec0-8c5216595a10)
+
 # Сеть цитирования 
 ## Описание сети 
 ```
